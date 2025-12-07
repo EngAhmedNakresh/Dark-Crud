@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+:root{
+  --basic-color: #1A1A2E;
+  --back-input: #2C2C42;
+  --color-input:white;
+}
+body{
+  background-color: var(--basic-color);
+}
+.line{
+  background: linear-gradient(to right,#53059c,#A020F0, #53059c,#A020F0,#53059c);
+  width: 10%;
+  height: 2.5px;
+  margin:7px auto;
+  box-shadow: 0 0 17px #A020F0;
+}
+input{
+  background-color: var(--back-input) !important;
+  color:var(--color-input) !important;
+  border: none !important;
+  height: 50px !important;
+  margin: 7px 0px !important;
+}
+input::placeholder{
+  color: rgba(255, 255, 255, 0.516) !important;
+}
+input:focus{
+  outline: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  transform: scale(1.04);
+  -webkit-transform: scale(1.04);
+  -moz-transform: scale(1.04);
+  -ms-transform: scale(1.04);
+  -o-transform: scale(1.04);
+  transition: .8s ease-in-out;
+  -webkit-transition: .8s ease-in-out;
+  -moz-transition: .8s ease-in-out;
+  -ms-transition: .8s ease-in-out;
+  -o-transition: .8s ease-in-out;
+}
+.small{
+  background-color: #ff6347 ;
+  height: 40px !important;
+}
+.same{
+  background: linear-gradient(to right,#53059c,#A020F0, #53059c,#A020F0,#53059c) !important;
+  color: var(--color-input);
+  transition: .8s all;
+  -webkit-transition: .8s all;
+  -moz-transition: .8s all;
+  -ms-transition: .8s all;
+  -o-transition: .8s all;
+  margin: 4px 0px !important;
+}
+.same:hover{
+  color: var(--color-input) !important;
+  letter-spacing: 2.5px;
+  background: linear-gradient(to right,#A020F0, #53059c,#A020F0,#53059c, #A020F0) !important;
+  
+}
+.Update{
+  background: linear-gradient(to right, #4CAF50, #6DD5ED) !important;
+  transition: .6s all;
+  -webkit-transition: .6s all;
+  -moz-transition: .6s all;
+  -ms-transition: .6s all;
+  -o-transition: .6s all;
+}
+.Update:hover{
+  background: linear-gradient(to right, #6DD5ED, #4CAF50) !important;
+  color: #1A1A2E;
+  transform: scale(.95);
+  -webkit-transform: scale(.95);
+  -moz-transform: scale(.95);
+  -ms-transform: scale(.95);
+  -o-transform: scale(.95);
+}
+.Delete{
+  background: linear-gradient(to right, #E53935, #EF5350) !important;
+  transition: .6s all;
+  -webkit-transition: .6s all;
+  -moz-transition: .6s all;
+  -ms-transition: .6s all;
+  -o-transition: .6s all;
+}
+.Delete:hover{
+  background: linear-gradient(to right, #EF5350, #E53935) !important;
+  color: #1A1A2E;
+  transform: scale(.95);
+  -webkit-transform: scale(.95);
+  -moz-transform: scale(.95);
+  -ms-transform: scale(.95);
+  -o-transform: scale(.95);
+}
+tbody{
+  background-color: var(--back-input) !important;
+}
+#totalbt::before{
+  content: "Total:";
+}
+.table-container {
+  width: 100%;
+  overflow-x: auto;     
+  overflow-y: hidden;   
+  white-space: nowrap; 
+  padding-bottom: 10px; 
+}
+.table-container table {
+  min-width: 900px;   
+}
+.same-2{
+  background: linear-gradient(to right, #8B0000, #FF2D2D, #8B0000, #FF2D2D) !important;
+}
+.same-2:hover{
+  background: linear-gradient(to right, #FF2D2D, #8B0000, #FF2D2D, #8B0000) !important;
+
+}
+
+.same-3{
+  background: linear-gradient(to right, #4CAF50, #6DD5ED) !important;
+  color: var(--color-input);
+  transition: .8s all;
+  -webkit-transition: .8s all;
+  -moz-transition: .8s all;
+  -ms-transition: .8s all;
+  -o-transition: .8s all;
+  margin: 4px 0px !important;
+}
+.same-3:hover{
+  color: var(--color-input) !important;
+  letter-spacing: 2.5px;
+  background: linear-gradient(to right, #6DD5ED, #4CAF50) !important;
+  
+}
+.Updated{
+  display: none;
+}
+
+
+
+
+
+
+
+
+body {
+  overflow-x: hidden;
+}

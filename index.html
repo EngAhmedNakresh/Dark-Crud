@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="auther" content="Eng.Ahmed_Salah_NAkresh">
+    <meta name="description" content="this web site is one of another web site as tranning on html & css languge">
+    <link rel="icon" href="">
+    
+    <!-- bootstrap link  -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!-- font awesome link  -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <!-- my css file  -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <title>Cruds Trainer</title>
+</head>
+<body>
+    <div class="allCruds container">
+        <div class="label text-center mt-4 text-white">
+            <h2 class="p-0 m-0 fw-bolder">Cruds</h2>
+            <p class="p-0 m-0">product management system</p>
+            <div class="line"></div>
+        </div>
+
+        <div class="allInput mt-4">
+            <input type="text" placeholder="Title" name="Title" id="Title" required class="form-control w-100">
+            <div class="collectionPrice d-flex align-items-center m-0 p-0  gap-2">
+                <input type="number" oninput="AddToTotal()" placeholder="Price" name="Price" id="Price" class="form-control m-0 " required>
+                <input type="number" oninput="AddToTotal()" placeholder="Taxes" name="Taxes" id="Taxes" class="form-control">
+                <input type="number" oninput="AddToTotal()" placeholder="Ads" name="Ads" id="Ads" class="form-control">
+                <input type="number" oninput="AddToTotal()" placeholder="Discount" name="Discount" id="Discount" class="form-control">
+                <button class="btn small d-flex"  id="totalbt"></button>
+            </div>
+            <input type="Number" placeholder="Count" name="Count" id="Count"  class="form-control w-100">
+            <input type="text" placeholder="Category" name="Category" id="Category"  class="form-control w-100">
+            <button class="btn rounded-pill same w-100" id="Create">Create</button>
+            <button  class="btn rounded-pill my-1 same-3 w-100 Updated" onclick="finalUpdate(temp)" id="Update+">Update</button>
+        </div>
+
+
+        <div class="output">
+            <input type="search" placeholder="Search" name="Search" id="Search" class=" form-control w-100" oninput="DoSearch(this.value)">
+            <div class="butn d-flex gap-2">
+                <button class="btn same w-100 rounded-pill" onclick="effectOnInput(this.id)" id="ByTitle">Search By Title</button>
+                <button class="btn same w-100 rounded-pill" onclick="effectOnInput(this.id)" id="ByCategory">Search By Category</button>
+            </div>
+            <div id="DeleteAll">
+
+            </div>
+            <div class="table-container">
+            <table class="text-white w-100 text-center my-3 ">
+                <thead >
+                    <tr>
+                        <th>ID</th>
+                        <th>TITLE</th>
+                        <th>PRICE</th>
+                        <th>TAXES</th>
+                        <th>ADS</th>
+                        <th>DISCOUNT</th>
+                        <th>TOTAL</th>
+                        <th>CATEGORY</th>
+                        <th>CONTROL</th>
+                    </tr>
+                </thead>
+                <tbody id="tbody">
+                    
+                </tbody>
+            </table>
+            </div>
+        </div>
+
+
+
+
+
+    </div>
+
+<!-- bootstrap js -->
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="مكتبه ال sweet alert/sweetalert2.all.min.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>
+
+
